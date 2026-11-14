@@ -1,14 +1,13 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "date": "2026-11-14",
-  "apk": "https://github.com/abbasanwar285-collab/vocad/releases/download/v1.1/VOCAD-1.1.apk",
-  "sha256": "0da99a6c1deb0838ec2706eb4ab04c4ab0f4ff41b03f2d20af3cfbe4589046c0",
-  "size": 3682132,
+  "apk": "https://github.com/abbasanwar285-collab/vocad/releases/download/v1.2/VOCAD-1.2.apk",
+  "sha256": "65f04d19a0eb9563b772c7e62a8db9668e9fe70cd2d0c20640732f3e90e6c314",
+  "size": 3683084,
   "minVersionCode": 1,
   "notes": [
-    "إشعار بالتحديثات داخل التطبيق: عند صدور إصدار جديد تظهر رسالة بما الجديد وزر «تحديث الآن».",
-    "التحديث يُنزَّل ويُتحقق من توقيعه قبل التثبيت، وحالاتك وترخيصك تبقى كما هي.",
-    "البحث عن تحديثات ورقم الإصدار من القائمة."
+    "بعد السماح بالتثبيت لأول مرة، يكمل التحديث تلقائياً عند رجوعك للتطبيق.",
+    "تحسين بسيط في بطاقة التحديث."
   ]
 }
