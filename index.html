@@ -11,9 +11,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="VOCAD · مراجعة حالات المختبر على هاتفك" />
   <meta property="og:description" content="افتح تصميم المختبر، ارسم وقِس واكتب، وأرسل تقريراً واضحاً. يعمل دون إنترنت. جرّبه 14 يوماً مجاناً." />
-  <meta property="og:image" content="https://abbasanwar285-collab.github.io/vocad/assets/og.png" />
   <meta property="og:locale" content="ar_IQ" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
@@ -43,33 +42,18 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero">
-      <svg class="contours" viewBox="0 0 1200 900" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
-        <defs>
-          <linearGradient id="cg" x1="0" y1="1" x2="1" y2="0">
-            <stop offset="0" stop-color="#0a5fd8" /><stop offset=".5" stop-color="#0bb2d4" /><stop offset="1" stop-color="#6bd788" />
-          </linearGradient>
-        </defs>
-        <g fill="none" stroke="url(#cg)" stroke-width="1.2">
-          <path d="M-40 640 C 120 560, 220 380, 360 360 S 560 520, 700 470 S 880 240, 1010 250 S 1180 380, 1260 330" />
-          <path d="M-40 680 C 130 600, 230 420, 365 402 S 565 560, 705 512 S 885 282, 1012 292 S 1182 420, 1260 372" opacity=".7" />
-          <path d="M-40 720 C 140 640, 240 460, 370 444 S 570 600, 710 554 S 890 324, 1014 334 S 1184 460, 1260 414" opacity=".5" />
-          <path d="M-40 760 C 150 680, 250 500, 375 486 S 575 640, 715 596 S 895 366, 1016 376 S 1186 500, 1260 456" opacity=".32" />
-          <path d="M-40 800 C 160 720, 260 540, 380 528 S 580 680, 720 638 S 900 408, 1018 418 S 1188 540, 1260 498" opacity=".2" />
-        </g>
-      </svg>
       <div class="wrap hero-in">
         <div class="hero-copy">
           <p class="eyebrow reveal"><span class="dot"></span> للطبيب والمختبر · Android</p>
-          <h1 class="reveal">راجِع تصميم المختبر<br />على هاتفك، <em>وارسم ملاحظتك</em><br />عليه مباشرة.</h1>
+          <h1 class="reveal">راجِع تصميم المختبر على هاتفك،<br /><em>وارسم ملاحظتك</em> عليه مباشرة.</h1>
           <p class="lead reveal">افتح ملف الحالة القادم من الواتساب، دوّره وقصّه وقِسه، ثم أرسل للمختبر تقريراً مرسوماً لا يحتمل سوء فهم. كل ذلك على الهاتف، ودون أن يغادر ملف المريض جهازك.</p>
           <div class="cta reveal" id="download">
             <a class="btn btn-glow btn-lg" href="https://github.com/abbasanwar285-collab/vocad/releases/latest/download/VOCAD.apk" data-dl>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
               <span><b>تحميل لأندرويد</b><small data-ver>آخر إصدار · APK</small></span>
             </a>
-            <a class="btn btn-ghost btn-lg" href="#film">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
-              <span><b>شاهد في 45 ثانية</b><small>فيديو التطبيق</small></span>
+            <a class="btn btn-ghost btn-lg" href="#how">
+              <span><b>كيف يعمل</b><small>أربع خطوات</small></span>
             </a>
           </div>
           <ul class="ticks reveal">
@@ -77,13 +61,6 @@
             <li>دون حساب ودون إنترنت</li>
             <li>تحديثات تصلك داخل التطبيق</li>
           </ul>
-        </div>
-        <div class="hero-phone reveal">
-          <div class="phone">
-            <video src="assets/media/demo.mp4" poster="assets/shots/overview.webp" autoplay muted loop playsinline preload="metadata" aria-label="عرض للتطبيق وهو يفتح حالة ويقيسها ويرسم عليها"></video>
-          </div>
-          <div class="float f1"><b dir="ltr">10.55 mm</b><small>قياس بين نقطتين</small></div>
-          <div class="float f2"><i class="num">1</i><span>تقليل الإطباق<small>مع ترك تماس خفيف</small></span></div>
         </div>
       </div>
       <div class="formats wrap" aria-label="الصيغ المدعومة">
@@ -133,58 +110,56 @@
         </header>
 
         <div class="feat-grid">
-          <article class="feat big">
-            <div class="feat-text">
-              <span class="tag">مقطع</span>
-              <h3>شاهد السماكة من الداخل</h3>
-              <p>ارسم خطاً عبر السن وشاهد حدود كل عنصر كخطوط ملوّنة: التاج والتحضير واللثة، كلٌّ بلونه.</p>
-            </div>
-            <figure class="mini-phone"><img src="assets/shots/section.webp" alt="مقطع عرضي لسن بخطوط ملونة لكل عنصر" loading="lazy" width="600" height="1230" /></figure>
-          </article>
-
           <article class="feat">
-            <figure class="mini-phone"><img src="assets/shots/measure.webp" alt="قياس 10.55 ملم بين نقطتين مع عدسة تكبير" loading="lazy" width="600" height="1230" /></figure>
             <div class="feat-text">
-              <span class="tag">قياس</span>
-              <h3>قياس بعدسة مكبّرة</h3>
-              <p>ضع إصبعك واسحب: عدسة تكبير تريك النقطة تحت إصبعك بدقة.</p>
+              <span class="tag">فنش لاين</span>
+              <h3>الفنش لاين، بلمسة واحدة</h3>
+              <p>اضغط على السن المحضّر: يقرأ VOCAD خط المختبر أو يكشف الحافة بنفسه. اسحب أي نقطة لتعديلها، ثم أرسل الخط للمختبر.</p>
             </div>
           </article>
-
           <article class="feat">
-            <figure class="mini-phone"><img src="assets/shots/note.webp" alt="ملاحظة مرقّمة بخيارات جاهزة مثل تقليل الإطباق" loading="lazy" width="600" height="1230" /></figure>
             <div class="feat-text">
-              <span class="tag">ملاحظات</span>
-              <h3>ملاحظات مرقّمة على السطح</h3>
-              <p>اختر من الطلبات الجاهزة: تقليل الإطباق، زيادة التماس، تعديل الحافة، أو اكتب ما تريد.</p>
+              <span class="tag">التماس والإطباق</span>
+              <h3>أين يلمس الفك المقابل؟</h3>
+              <p>خريطة ألوان لنقاط الإطباق والتماس الجانبي، مع قيمة كل نقطة بالمليمتر.</p>
             </div>
           </article>
-
           <article class="feat">
-            <figure class="mini-phone"><img src="assets/shots/heatmap.webp" alt="خريطة ألوان تبين الإضافة والإزالة بالمليمتر" loading="lazy" width="600" height="1230" /></figure>
             <div class="feat-text">
               <span class="tag">تعديل شكلي</span>
               <h3>عدّل الشكل، وأرِه الفرق</h3>
               <p>أضف أو أزل أو نعّم، وخريطة الفرق تبيّن للمختبر كم أضفت وأين، بالمليمتر.</p>
             </div>
           </article>
-
           <article class="feat">
-            <figure class="mini-phone"><img src="assets/shots/objects.webp" alt="لوحة العناصر بإظهار وإخفاء وشفافية لكل جزء" loading="lazy" width="600" height="1230" /></figure>
             <div class="feat-text">
-              <span class="tag">العناصر</span>
-              <h3>كل جزء بيدك</h3>
-              <p>أظهر أو أخفِ أو اجعل شفافاً: التصميم، اللثة، الفك، والفك المقابل.</p>
+              <span class="tag">مقطع</span>
+              <h3>شاهد السماكة من الداخل</h3>
+              <p>مرّر خطاً عبر السن وشاهد حدود كل عنصر في نافذة صغيرة، ثم حرّك المقطع بإصبعك.</p>
+            </div>
+          </article>
+          <article class="feat">
+            <div class="feat-text">
+              <span class="tag">الإدخال</span>
+              <h3>اتجاه إدخال الجسر</h3>
+              <p>يقترح أفضل اتجاه إدخال، ويلوّن المناطق المحجوبة، ويقيس توازي الدعامات.</p>
+            </div>
+          </article>
+          <article class="feat">
+            <div class="feat-text">
+              <span class="tag">قلم وملاحظات</span>
+              <h3>ارسم على السطح نفسه</h3>
+              <p>خط يمشي على النموذج بألوان ورق العض، وملاحظات مرقّمة بطلبات جاهزة مثل «تقليل الإطباق».</p>
             </div>
           </article>
 
           <ul class="feat-list">
-            <li><b>فنش لاين</b><span>كشف تلقائي للحافة، أو تعديل خط المختبر نقطةً نقطة، وتصديره للمختبر.</span></li>
-            <li><b>اتجاه الإدخال</b><span>راجع مسار إدخال التعويض والمناطق المحجوبة.</span></li>
-            <li><b>التماس والسماكة</b><span>خريطة ألوان لمناطق التماس مع الفك المقابل وسماكة التصميم.</span></li>
+            <li><b>قياس بعدسة مكبّرة</b><span>ضع إصبعك واسحب: عدسة تكبير تريك النقطة تحت إصبعك بدقة.</span></li>
             <li><b>قبل وبعد</b><span>أرفق نسخة المختبر المعدّلة وقارنها بفاصل تسحبه بإصبعك.</span></li>
             <li><b>محادثة على الحالة</b><span>المختبر يرد على كل ملاحظة: «تم التنفيذ» أو «أحتاج توضيح».</span></li>
+            <li><b>العناصر</b><span>أظهر أو أخفِ أو غيّر الشفافية واللون لكل جزء: التصميم، اللثة، الفك المقابل، وكل تحضير.</span></li>
             <li><b>الحالات الأخيرة</b><span>ارجع لأي حالة فتحتها ومعها كل رسوماتك.</span></li>
+            <li><b>للطبيب وللمختبر</b><span>نفس التطبيق للطرفين: الطبيب يطلب، والمختبر يرد على الحالة نفسها.</span></li>
           </ul>
         </div>
       </div>
@@ -204,18 +179,12 @@
             <li><b>ملف مراجعة</b> يفتحه المختبر في VOCAD ويرد عليه</li>
           </ul>
         </div>
-        <figure class="report-sheet">
-          <img src="assets/shots/report.webp" alt="مثال على تقرير الحالة: منظر رئيسي، منظران، ملاحظة، قياس، وخريطة الفرق" loading="lazy" width="900" height="1768" />
-        </figure>
       </div>
     </section>
 
     <!-- PRIVACY -->
     <section class="privacy" id="privacy">
       <div class="wrap privacy-in">
-        <div class="lock" aria-hidden="true">
-          <svg viewBox="0 0 120 120"><rect x="26" y="52" width="68" height="52" rx="12" /><path d="M40 52V38a20 20 0 0 1 40 0v14" /><circle cx="60" cy="76" r="6" /><path d="M60 82v8" /></svg>
-        </div>
         <div>
           <p class="kicker">الخصوصية</p>
           <h2>ملف المريض لا يغادر هاتفك.</h2>
@@ -225,22 +194,6 @@
             <p><b>أنت من يرسل.</b> لا يخرج شيء إلا عندما تضغط مشاركة وتختار المحادثة بنفسك.</p>
             <p><b>الإنترنت للتحديث فقط.</b> التطبيق يسأل موقعنا هل يوجد إصدار أحدث، ولا يرسل أي معلومة.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FILM -->
-    <section class="film" id="film">
-      <div class="wrap film-in">
-        <div class="film-copy">
-          <p class="kicker">شاهد</p>
-          <h2>حالة كاملة،<br />من الفتح إلى الإرسال.</h2>
-          <p class="lead">تدوير وتكبير، إخفاء العناصر، مقطع ملوّن، قياس بالعدسة، قلم وملاحظة، تعديل شكلي بخريطة فرق، ثم التقرير. حالة تجريبية دون بيانات مريض.</p>
-        </div>
-        <div class="film-frame">
-          <video controls preload="none" poster="assets/media/promo-poster.webp" playsinline>
-            <source src="assets/media/promo.mp4" type="video/mp4" />
-          </video>
         </div>
       </div>
     </section>
