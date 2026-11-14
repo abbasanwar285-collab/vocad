@@ -1,13 +1,14 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "date": "2026-11-14",
-  "apk": "https://github.com/abbasanwar285-collab/vocad/releases/download/v1.2/VOCAD-1.2.apk",
-  "sha256": "65f04d19a0eb9563b772c7e62a8db9668e9fe70cd2d0c20640732f3e90e6c314",
-  "size": 3683084,
+  "apk": "https://github.com/abbasanwar285-collab/vocad/releases/download/v1.3/VOCAD-1.3.apk",
+  "sha256": "0d8656980d18ac35260265bd86d8031d2eeec6bcd52179cd0e507da86e29efdb",
+  "size": 3689875,
   "minVersionCode": 1,
   "notes": [
-    "بعد السماح بالتثبيت لأول مرة، يكمل التحديث تلقائياً عند رجوعك للتطبيق.",
-    "تحسين بسيط في بطاقة التحديث."
+    "دعم اللغة الإنجليزية: غيّر اللغة من الإعدادات (العربية / English)",
+    "VOCAD يظهر الآن لفتح ملفات STL من الملفات والواتساب: اختر VOCAD ثم «دائماً» ليصبح الافتراضي",
+    "التحقق من التحديثات عند كل فتح للتطبيق"
   ]
 }
