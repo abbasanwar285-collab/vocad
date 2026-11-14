@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>VOCAD · مراجعة حالات المختبر على هاتفك</title>
+  <meta name="description" content="VOCAD تطبيق أندرويد لأطباء الأسنان: افتح ملف تصميم المختبر (exocad HTML و STL و PLY و OBJ)، ارسم وقِس واكتب ملاحظاتك، وأرسل تقريراً واضحاً للمختبر. يعمل دون إنترنت، وملفات المرضى لا تغادر هاتفك." />
+  <meta name="theme-color" content="#0b1117" />
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg" />
+  <link rel="apple-touch-icon" href="assets/icon-180.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VOCAD · مراجعة حالات المختبر على هاتفك" />
+  <meta property="og:description" content="افتح تصميم المختبر، ارسم وقِس واكتب، وأرسل تقريراً واضحاً. يعمل دون إنترنت. جرّبه 14 يوماً مجاناً." />
+  <meta property="og:image" content="https://abbasanwar285-collab.github.io/vocad/assets/og.png" />
+  <meta property="og:locale" content="ar_IQ" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top" aria-label="VOCAD">
+        <img class="brand-icon" src="assets/icon.svg" alt="" width="36" height="36" />
+        <img class="brand-word" src="assets/wordmark-white.svg" alt="VOCAD" width="104" height="18" />
+      </a>
+      <nav class="links" aria-label="أقسام الموقع">
+        <a href="#features">المزايا</a>
+        <a href="#how">كيف يعمل</a>
+        <a href="#privacy">الخصوصية</a>
+        <a href="#licence">الترخيص</a>
+        <a href="#install">التثبيت</a>
+        <a href="#faq">أسئلة</a>
+      </nav>
+      <a class="btn btn-sm btn-glow" href="#download" data-dl>تحميل</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <svg class="contours" viewBox="0 0 1200 900" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="cg" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#0a5fd8" /><stop offset=".5" stop-color="#0bb2d4" /><stop offset="1" stop-color="#6bd788" />
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#cg)" stroke-width="1.2">
+          <path d="M-40 640 C 120 560, 220 380, 360 360 S 560 520, 700 470 S 880 240, 1010 250 S 1180 380, 1260 330" />
+          <path d="M-40 680 C 130 600, 230 420, 365 402 S 565 560, 705 512 S 885 282, 1012 292 S 1182 420, 1260 372" opacity=".7" />
+          <path d="M-40 720 C 140 640, 240 460, 370 444 S 570 600, 710 554 S 890 324, 1014 334 S 1184 460, 1260 414" opacity=".5" />
+          <path d="M-40 760 C 150 680, 250 500, 375 486 S 575 640, 715 596 S 895 366, 1016 376 S 1186 500, 1260 456" opacity=".32" />
+          <path d="M-40 800 C 160 720, 260 540, 380 528 S 580 680, 720 638 S 900 408, 1018 418 S 1188 540, 1260 498" opacity=".2" />
+        </g>
+      </svg>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot"></span> للطبيب والمختبر · Android</p>
+          <h1 class="reveal">راجِع تصميم المختبر<br />على هاتفك، <em>وارسم ملاحظتك</em><br />عليه مباشرة.</h1>
+          <p class="lead reveal">افتح ملف الحالة القادم من الواتساب، دوّره وقصّه وقِسه، ثم أرسل للمختبر تقريراً مرسوماً لا يحتمل سوء فهم. كل ذلك على الهاتف، ودون أن يغادر ملف المريض جهازك.</p>
+          <div class="cta reveal" id="download">
+            <a class="btn btn-glow btn-lg" href="https://github.com/abbasanwar285-collab/vocad/releases/latest/download/VOCAD.apk" data-dl>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
+              <span><b>تحميل لأندرويد</b><small data-ver>آخر إصدار · APK</small></span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#film">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+              <span><b>شاهد في 45 ثانية</b><small>فيديو التطبيق</small></span>
+            </a>
+          </div>
+          <ul class="ticks reveal">
+            <li>تجربة كاملة 14 يوماً مجاناً</li>
+            <li>دون حساب ودون إنترنت</li>
+            <li>تحديثات تصلك داخل التطبيق</li>
+          </ul>
+        </div>
+        <div class="hero-phone reveal">
+          <div class="phone">
+            <video src="assets/media/demo.mp4" poster="assets/shots/overview.webp" autoplay muted loop playsinline preload="metadata" aria-label="عرض للتطبيق وهو يفتح حالة ويقيسها ويرسم عليها"></video>
+          </div>
+          <div class="float f1"><b dir="ltr">10.55 mm</b><small>قياس بين نقطتين</small></div>
+          <div class="float f2"><i class="num">1</i><span>تقليل الإطباق<small>مع ترك تماس خفيف</small></span></div>
+        </div>
+      </div>
+      <div class="formats wrap" aria-label="الصيغ المدعومة">
+        <span>يفتح</span>
+        <b>exocad HTML</b><b>dentalCADWeb</b><b>STL</b><b>PLY</b><b>OBJ</b><b>ملف مراجعة .json</b>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="paper" id="how">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">كيف يعمل</p>
+          <h2>من رسالة المختبر إلى ردّك،<br />في أربع خطوات.</h2>
+        </header>
+        <ol class="steps">
+          <li>
+            <span class="step-n">01</span>
+            <h3>يصلك الملف</h3>
+            <p>المختبر يرسل ملف التصميم كالمعتاد على الواتساب أو البريد. اضغط عليه واختر «فتح بـ VOCAD».</p>
+          </li>
+          <li>
+            <span class="step-n">02</span>
+            <h3>تراجعه بيدك</h3>
+            <p>دوّر النموذج، أخفِ الفك المقابل، اعرض المقطع، وقِس السماكات والمسافات بإصبعك.</p>
+          </li>
+          <li>
+            <span class="step-n">03</span>
+            <h3>ترسم ما تريده</h3>
+            <p>خطوط وملاحظات مرقّمة وفنش لاين، وتعديل شكلي يُظهر الفرق بخريطة ألوان.</p>
+          </li>
+          <li>
+            <span class="step-n">04</span>
+            <h3>ترسل التقرير</h3>
+            <p>صورة أو تقرير أو ملف مراجعة يفتحه المختبر في VOCAD ويرد عليك نقطةً نقطة.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+      <div class="wrap">
+        <header class="sec-head light">
+          <p class="kicker">المزايا</p>
+          <h2>كل ما تحتاجه لتقول للمختبر<br />«هنا بالضبط».</h2>
+        </header>
+
+        <div class="feat-grid">
+          <article class="feat big">
+            <div class="feat-text">
+              <span class="tag">مقطع</span>
+              <h3>شاهد السماكة من الداخل</h3>
+              <p>ارسم خطاً عبر السن وشاهد حدود كل عنصر كخطوط ملوّنة: التاج والتحضير واللثة، كلٌّ بلونه.</p>
+            </div>
+            <figure class="mini-phone"><img src="assets/shots/section.webp" alt="مقطع عرضي لسن بخطوط ملونة لكل عنصر" loading="lazy" width="600" height="1230" /></figure>
+          </article>
+
+          <article class="feat">
+            <figure class="mini-phone"><img src="assets/shots/measure.webp" alt="قياس 10.55 ملم بين نقطتين مع عدسة تكبير" loading="lazy" width="600" height="1230" /></figure>
+            <div class="feat-text">
+              <span class="tag">قياس</span>
+              <h3>قياس بعدسة مكبّرة</h3>
+              <p>ضع إصبعك واسحب: عدسة تكبير تريك النقطة تحت إصبعك بدقة.</p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <figure class="mini-phone"><img src="assets/shots/note.webp" alt="ملاحظة مرقّمة بخيارات جاهزة مثل تقليل الإطباق" loading="lazy" width="600" height="1230" /></figure>
+            <div class="feat-text">
+              <span class="tag">ملاحظات</span>
+              <h3>ملاحظات مرقّمة على السطح</h3>
+              <p>اختر من الطلبات الجاهزة: تقليل الإطباق، زيادة التماس، تعديل الحافة، أو اكتب ما تريد.</p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <figure class="mini-phone"><img src="assets/shots/heatmap.webp" alt="خريطة ألوان تبين الإضافة والإزالة بالمليمتر" loading="lazy" width="600" height="1230" /></figure>
+            <div class="feat-text">
+              <span class="tag">تعديل شكلي</span>
+              <h3>عدّل الشكل، وأرِه الفرق</h3>
+              <p>أضف أو أزل أو نعّم، وخريطة الفرق تبيّن للمختبر كم أضفت وأين، بالمليمتر.</p>
+            </div>
+          </article>
+
+          <article class="feat">
+            <figure class="mini-phone"><img src="assets/shots/objects.webp" alt="لوحة العناصر بإظهار وإخفاء وشفافية لكل جزء" loading="lazy" width="600" height="1230" /></figure>
+            <div class="feat-text">
+              <span class="tag">العناصر</span>
+              <h3>كل جزء بيدك</h3>
+              <p>أظهر أو أخفِ أو اجعل شفافاً: التصميم، اللثة، الفك، والفك المقابل.</p>
+            </div>
+          </article>
+
+          <ul class="feat-list">
+            <li><b>فنش لاين</b><span>كشف تلقائي للحافة، أو تعديل خط المختبر نقطةً نقطة، وتصديره للمختبر.</span></li>
+            <li><b>اتجاه الإدخال</b><span>راجع مسار إدخال التعويض والمناطق المحجوبة.</span></li>
+            <li><b>التماس والسماكة</b><span>خريطة ألوان لمناطق التماس مع الفك المقابل وسماكة التصميم.</span></li>
+            <li><b>قبل وبعد</b><span>أرفق نسخة المختبر المعدّلة وقارنها بفاصل تسحبه بإصبعك.</span></li>
+            <li><b>محادثة على الحالة</b><span>المختبر يرد على كل ملاحظة: «تم التنفيذ» أو «أحتاج توضيح».</span></li>
+            <li><b>الحالات الأخيرة</b><span>ارجع لأي حالة فتحتها ومعها كل رسوماتك.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPORT -->
+    <section class="paper report" id="report">
+      <div class="wrap report-in">
+        <div class="report-copy">
+          <p class="kicker">التقرير</p>
+          <h2>ما يصل للمختبر:<br />صفحة واحدة، لا تحتاج شرحاً.</h2>
+          <p class="lead dark">الزاوية التي رسمت عليها، ومنظران إضافيان، وكل ملاحظة بنصّها، وكل قياس، وأقصى إضافة وإزالة في التعديل الشكلي. يُرسل من زر المشاركة إلى أي تطبيق.</p>
+          <ul class="share-list">
+            <li><b>صورة للعرض الحالي</b> PNG مع الدبابيس والقياسات</li>
+            <li><b>تقرير الحالة</b> صورة أو PDF</li>
+            <li><b>ملف STL</b> لكل عنصر، أو ملف واحد</li>
+            <li><b>ملف مراجعة</b> يفتحه المختبر في VOCAD ويرد عليه</li>
+          </ul>
+        </div>
+        <figure class="report-sheet">
+          <img src="assets/shots/report.webp" alt="مثال على تقرير الحالة: منظر رئيسي، منظران، ملاحظة، قياس، وخريطة الفرق" loading="lazy" width="900" height="1768" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- PRIVACY -->
+    <section class="privacy" id="privacy">
+      <div class="wrap privacy-in">
+        <div class="lock" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><rect x="26" y="52" width="68" height="52" rx="12" /><path d="M40 52V38a20 20 0 0 1 40 0v14" /><circle cx="60" cy="76" r="6" /><path d="M60 82v8" /></svg>
+        </div>
+        <div>
+          <p class="kicker">الخصوصية</p>
+          <h2>ملف المريض لا يغادر هاتفك.</h2>
+          <div class="priv-grid">
+            <p><b>بدون حساب، بدون خادم.</b> كل الفتح والرسم والقياس يحدث على الهاتف نفسه.</p>
+            <p><b>يعمل دون إنترنت.</b> في العيادة أو في الطريق، الحالة تفتح بلا شبكة.</p>
+            <p><b>أنت من يرسل.</b> لا يخرج شيء إلا عندما تضغط مشاركة وتختار المحادثة بنفسك.</p>
+            <p><b>الإنترنت للتحديث فقط.</b> التطبيق يسأل موقعنا هل يوجد إصدار أحدث، ولا يرسل أي معلومة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILM -->
+    <section class="film" id="film">
+      <div class="wrap film-in">
+        <div class="film-copy">
+          <p class="kicker">شاهد</p>
+          <h2>حالة كاملة،<br />من الفتح إلى الإرسال.</h2>
+          <p class="lead">تدوير وتكبير، إخفاء العناصر، مقطع ملوّن، قياس بالعدسة، قلم وملاحظة، تعديل شكلي بخريطة فرق، ثم التقرير. حالة تجريبية دون بيانات مريض.</p>
+        </div>
+        <div class="film-frame">
+          <video controls preload="none" poster="assets/media/promo-poster.webp" playsinline>
+            <source src="assets/media/promo.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- LICENCE -->
+    <section class="paper" id="licence">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">الترخيص</p>
+          <h2>جرّبه كاملاً أولاً،<br />ثم فعّله باسمك.</h2>
+        </header>
+        <div class="plans">
+          <article class="plan">
+            <p class="plan-k">أول 14 يوماً</p>
+            <h3>تجربة كاملة</h3>
+            <p class="plan-price">مجاناً</p>
+            <ul>
+              <li>كل الأدوات: رسم، قياس، مقطع، تعديل</li>
+              <li>كل أنواع التصدير والتقارير</li>
+              <li>لا حساب ولا بطاقة دفع</li>
+            </ul>
+          </article>
+          <article class="plan hot">
+            <p class="plan-k">ترخيص طبيب</p>
+            <h3>VOCAD باسمك</h3>
+            <p class="plan-price">تفعيل خلال دقائق</p>
+            <ul>
+              <li>ترخيص شخصي على هاتفك، يظهر اسمك على التقارير</li>
+              <li>كل الأدوات وكل التحديثات</li>
+              <li>اطلبه من داخل التطبيق: «الترخيص» ← «طلب التفعيل»</li>
+            </ul>
+            <a class="btn btn-glow" href="https://wa.me/9647810988380?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5%20VOCAD" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z" /></svg>
+              <span><b>اسأل على الواتساب</b></span>
+            </a>
+          </article>
+          <article class="plan">
+            <p class="plan-k">بعد التجربة دون ترخيص</p>
+            <h3>وضع القراءة</h3>
+            <p class="plan-price">مجاناً دائماً</p>
+            <ul>
+              <li>فتح الحالات ومشاهدتها</li>
+              <li>الرد على ملاحظات المختبر</li>
+              <li>مناسب لفنيي المختبر لقراءة ردود الطبيب</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTALL -->
+    <section class="install" id="install">
+      <div class="wrap install-in">
+        <div>
+          <p class="kicker">التثبيت</p>
+          <h2>التثبيت مرة واحدة،<br />والتحديثات تأتيك.</h2>
+          <p class="lead">VOCAD يُوزَّع مباشرة من هذا الموقع. أندرويد يسألك مرة واحدة أن تسمح بالتثبيت من المتصفح، وبعدها كل إصدار جديد يظهر لك داخل التطبيق.</p>
+          <a class="btn btn-glow btn-lg" href="https://github.com/abbasanwar285-collab/vocad/releases/latest/download/VOCAD.apk" data-dl>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
+            <span><b>تحميل VOCAD</b><small data-ver>آخر إصدار · APK</small></span>
+          </a>
+          <p class="fine">يعمل على أندرويد 6 فما فوق. نسخة آيفون قيد التحضير.</p>
+        </div>
+        <ol class="install-steps">
+          <li><b>حمّل الملف</b><span>اضغط «تحميل» من هاتف أندرويد. يُحفظ ملف <code>VOCAD.apk</code> في التنزيلات.</span></li>
+          <li><b>افتحه</b><span>من إشعار التنزيل أو من تطبيق الملفات.</span></li>
+          <li><b>اسمح بالتثبيت</b><span>إذا ظهرت رسالة «لأسباب أمنية…» اضغط «الإعدادات» وفعّل «السماح من هذا المصدر»، ثم ارجع.</span></li>
+          <li><b>ثبّت وافتح</b><span>اضغط «تثبيت». إذا ظهر تنبيه Play Protect اختر «تثبيت على أي حال»؛ التطبيق موقّع بمفتاح VOCAD الخاص.</span></li>
+          <li class="upd"><b>التحديثات</b><span>عند صدور إصدار جديد تظهر لك رسالة «تحديث جديد متوفر» مع ما الجديد فيه. اضغط «تحديث الآن» ثم «تحديث»، وحالاتك وترخيصك تبقى كما هي.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CHANGELOG -->
+    <section class="paper changes" id="changes">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">سجل الإصدارات</p>
+          <h2>ما الجديد.</h2>
+        </header>
+        <div class="log" data-log>
+          <p class="log-empty">يُحمَّل سجل الإصدارات…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap faq-in">
+        <header class="sec-head light">
+          <p class="kicker">أسئلة</p>
+          <h2>أسئلة تتكرر.</h2>
+        </header>
+        <div class="qa">
+          <details>
+            <summary>ما الملفات التي يفتحها؟</summary>
+            <p>ملفات العرض التي يصدّرها exocad (HTML و dentalCADWeb) بما فيها المحمية بكلمة مرور، وملفات STL و PLY و OBJ من أي برنامج أو سكانر، وملفات المراجعة التي يصدّرها VOCAD نفسه.</p>
+          </details>
+          <details>
+            <summary>هل يحتاج المختبر VOCAD أيضاً؟</summary>
+            <p>لا. الصورة والتقرير يفتحان على أي جهاز. لكن إذا فتح المختبر ملف المراجعة في VOCAD يرى رسوماتك على النموذج نفسه ويرد على كل ملاحظة.</p>
+          </details>
+          <details>
+            <summary>كيف تصلني التحديثات؟</summary>
+            <p>عند فتح التطبيق يسأل موقعنا هل يوجد إصدار أحدث. إذا وجد تظهر لك رسالة بما الجديد وزر «تحديث الآن»: يُنزَّل التحديث ويُتحقق منه ثم تفتح نافذة التثبيت. يمكنك أيضاً البحث يدوياً من القائمة ← «البحث عن تحديثات».</p>
+          </details>
+          <details>
+            <summary>هل أفقد حالاتي أو ترخيصي عند التحديث؟</summary>
+            <p>لا. التحديث يستبدل التطبيق ويُبقي بياناته: الحالات الأخيرة، الرسومات، الإعدادات، والترخيص.</p>
+          </details>
+          <details>
+            <summary>غيّرت هاتفي، ماذا عن الترخيص؟</summary>
+            <p>الترخيص مرتبط بالهاتف. راسلنا على الواتساب برقم النسخة الجديد من شاشة «الترخيص» ونرتّب نقله.</p>
+          </details>
+          <details>
+            <summary>هل يصلح للتشخيص؟</summary>
+            <p>لا. VOCAD وسيلة تواصل بين الطبيب والمختبر ومراجعة للتصميم. القرار السريري يبقى للطبيب.</p>
+          </details>
+          <details>
+            <summary>لماذا ليس على Google Play؟</summary>
+            <p>نوزّعه مباشرة حالياً حتى تصل التحديثات بسرعة. التطبيق موقّع بمفتاح ثابت، وكل تحديث يُتحقق من توقيعه قبل التثبيت.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <div class="foot-brand">
+        <img src="assets/icon.svg" alt="" width="44" height="44" />
+        <div>
+          <img src="assets/wordmark-white.svg" alt="VOCAD" width="110" height="19" />
+          <p>مراجعة الحالات بين الطبيب والمختبر</p>
+        </div>
+      </div>
+      <div class="foot-links">
+        <a href="https://wa.me/9647810988380" target="_blank" rel="noopener">واتساب</a>
+        <a href="#install">التثبيت</a>
+        <a href="#changes">سجل الإصدارات</a>
+      </div>
+      <p class="foot-note">للتواصل مع المختبر فقط، وليس للتشخيص. <span dir="ltr">For communication only, not for diagnosis.</span> · <span data-ver-plain></span></p>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn-glow" href="https://github.com/abbasanwar285-collab/vocad/releases/latest/download/VOCAD.apk" data-dl>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
+      <span><b>تحميل VOCAD</b><small data-ver>APK</small></span>
+    </a>
+  </div>
+
+  <script src="site.js" defer></script>
+</body>
+</html>
