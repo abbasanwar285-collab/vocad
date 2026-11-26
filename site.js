@@ -8,40 +8,44 @@
   };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+  const ua = navigator.userAgent || '';
+  const isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  // iPhone/iPad visitors: say plainly that it is Android only for now.
+  if (isIOS) {
+    $$('[data-ver]').forEach((el) => { el.textContent = 'لهواتف أندرويد · نسخة آيفون قريباً'; });
+  }
+
   fetch('version.json', { cache: 'no-cache' })
     .then((r) => (r.ok ? r.json() : null))
     .then((v) => {
       if (!v) return;
       $$('[data-dl]').forEach((a) => { if (a.getAttribute('href') !== '#download') a.href = v.apk; });
-      $$('[data-ver]').forEach((el) => { el.textContent = `الإصدار ${v.versionName} · ${mb(v.size)}`; });
+      if (!isIOS) $$('[data-ver]').forEach((el) => { el.textContent = `الإصدار ${v.versionName} · ${mb(v.size)}`; });
       $$('[data-ver-plain]').forEach((el) => { el.textContent = `الإصدار ${v.versionName}`; });
     })
     .catch(() => {});
 
   const log = document.querySelector('[data-log]');
-  fetch('releases.json', { cache: 'no-cache' })
-    .then((r) => (r.ok ? r.json() : []))
-    .then((list) => {
-      if (!list.length) { log.innerHTML = '<p class="log-empty">سيظهر هنا ما يتغير في كل إصدار.</p>'; return; }
-      log.innerHTML = list.map((r, i) => `
-        <article class="rel">
-          <div class="rel-v"><b>${esc(r.versionName)}</b><small>${esc(date(r.date))}</small>${i === 0 ? '<span class="latest">الأحدث</span>' : ''}</div>
-          <ul>${(r.notes || []).map((n) => `<li>${esc(n)}</li>`).join('')}</ul>
-        </article>`).join('');
-    })
-    .catch(() => { log.innerHTML = ''; });
-
-  // iPhone visitors: say plainly that it is Android only for now.
-  if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
-    $$('[data-ver]').forEach((el) => { el.textContent = 'لهواتف أندرويد · نسخة آيفون قريباً'; });
+  if (log) {
+    fetch('releases.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : []))
+      .then((list) => {
+        if (!list.length) { log.innerHTML = '<p class="log-empty">سيظهر هنا ما يتغير في كل إصدار.</p>'; return; }
+        log.innerHTML = list.map((r, i) => `
+          <article class="rel">
+            <div class="rel-v"><b>${esc(r.versionName)}</b><small>${esc(date(r.date))}</small>${i === 0 ? '<span class="latest">الأحدث</span>' : ''}</div>
+            <ul>${(r.notes || []).map((n) => `<li>${esc(n)}</li>`).join('')}</ul>
+          </article>`).join('');
+      })
+      .catch(() => { log.innerHTML = ''; });
   }
 
   const nav = document.querySelector('.nav');
   const bar = document.querySelector('.mobile-bar');
   const hero = document.querySelector('.hero');
   const onScroll = () => {
-    nav.classList.toggle('scrolled', scrollY > 8);
-    bar.classList.toggle('show', scrollY > hero.offsetHeight * 0.75);
+    nav?.classList.toggle('scrolled', scrollY > 8);
+    if (bar && hero) bar.classList.toggle('show', scrollY > hero.offsetHeight * 0.75);
   };
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();

@@ -1,5 +1,22 @@
 [
   {
+    "versionName": "1.4",
+    "versionCode": 5,
+    "date": "2026-11-26",
+    "notes": [
+      "تصدير حزمة كاملة للمختبر بملف مضغوط واحد (ZIP) يضم التقرير PDF وملفات STL والفنش لاين وملف المراجعة",
+      "فتح حزم الحالات المضغوطة (ZIP) واستيراد خطوط الحافة (XYZ / PTS) وإضافة ملفات متعددة للحالة المفتوحة",
+      "قياس فجوة الإسمنت الحية بالميكرومتر (µm) داخل نافذة المقطع وتحديث خريطة الإطباق لحظياً أثناء التعديل",
+      "تحسينات شاملة في دقة سُمك التاج وباطن التصميم والحفظ التلقائي وسرعة الأداء"
+    ],
+    "notesEn": [
+      "Complete lab bundle (.zip): export PDF report, edited STLs, finish lines and review file in one archive",
+      "Open .zip case bundles, import .xyz / .pts finish-line curves, and add extra meshes to an open case",
+      "Live cement-gap readout (µm) in the 2D section window and real-time contact map updates while sculpting",
+      "Improved crown thickness & intaglio undercut accuracy, faster auto-save, and keyboard shortcuts"
+    ]
+  },
+  {
     "versionName": "1.3",
     "versionCode": 4,
     "date": "2026-11-14",
